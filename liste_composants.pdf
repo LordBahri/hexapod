@@ -1,0 +1,502 @@
+%PDF-1.4
+1 0 obj
+<< /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> >> >>
+endobj
+3 0 obj
+<< /Length 9399 >>
+stream
+0.102 0.102 0.180 rg
+40 764 515 36 re f
+1.000 1.000 1.000 rg
+BT /F2 16 Tf 48 772 Td (Hexapode ? Liste des Composants \(v2\)) Tj ET
+0 0 0 rg 0 0 0 RG
+BT /F1 7 Tf 40 754 Td (Architecture : 2x ESP32-S3  |  MG996R x18  |  BNO085  |  INMP441  |  UART inter-ESP32) Tj ET
+0.950 0.970 1.000 rg
+40 682 515 56 re f
+0 0 0 rg 0 0 0 RG
+0.300 0.300 0.600 RG
+0.5 w 40 682 515 56 re S
+BT /F2 8.5 Tf 46 724 Td (ESP32 #1  \(Temps réel\)) Tj ET
+BT /F1 7.5 Tf 46 714 Td (2x PCA9685 ? 18x MG996R) Tj ET
+BT /F1 7.5 Tf 46 705 Td (BNO085 IMU  |  6x touch  |  Relais) Tj ET
+BT /F1 7.5 Tf 46 696 Td (Boucle 200Hz) Tj ET
+BT /F2 8 Tf 275 714 Td (??? UART ???) Tj ET
+BT /F1 7 Tf 279 705 Td (921 600 bps) Tj ET
+BT /F1 7 Tf 283 696 Td (< 1ms) Tj ET
+BT /F2 8.5 Tf 327 724 Td (ESP32 #2  \(Perception / IA\)) Tj ET
+BT /F1 7.5 Tf 327 714 Td (OV2640 x2  |  INMP441  |  MAX98357A) Tj ET
+BT /F1 7.5 Tf 327 705 Td (SSD1306  |  micro-ROS  |  LLM API) Tj ET
+BT /F1 7.5 Tf 327 696 Td (Vision  |  Audio  |  Comportement) Tj ET
+0.059 0.196 0.376 rg
+40 660 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 664 Td (1. Contrôleurs ? ESP32 #1  \(Temps réel\)) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 642 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 645 Td (#) Tj ET
+BT /F2 8.5 Tf 64 645 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 645 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 645 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 629 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 632 Td (1) Tj ET
+BT /F1 8.5 Tf 64 632 Td (ESP32-S3-DevKit-C  #1) Tj ET
+BT /F1 8.5 Tf 274 632 Td (1) Tj ET
+BT /F1 8.5 Tf 319 632 Td (Contrôle bas niveau : servos, capteurs, sécurité) Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 619 Td (2) Tj ET
+BT /F1 8.5 Tf 64 619 Td (Module PWM PCA9685 16 canaux) Tj ET
+BT /F1 8.5 Tf 274 619 Td (2) Tj ET
+BT /F1 8.5 Tf 319 619 Td (Servos via I2C \(0x40 + 0x41\)) Tj ET
+0 0 0 rg 0 0 0 RG
+0.059 0.310 0.196 rg
+40 594 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 598 Td (2. Contrôleurs ? ESP32 #2  \(Perception / IA\)) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 576 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 579 Td (#) Tj ET
+BT /F2 8.5 Tf 64 579 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 579 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 579 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 563 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 566 Td (3) Tj ET
+BT /F1 8.5 Tf 64 566 Td (ESP32-S3-DevKit-C  #2) Tj ET
+BT /F1 8.5 Tf 274 566 Td (1) Tj ET
+BT /F1 8.5 Tf 319 566 Td (Haut niveau : vision, audio, micro-ROS, LLM API) Tj ET
+0 0 0 rg 0 0 0 RG
+0.310 0.180 0.059 rg
+40 541 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 545 Td (3. Liaison inter-ESP32) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 523 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 526 Td (#) Tj ET
+BT /F2 8.5 Tf 64 526 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 526 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 526 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 510 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 513 Td (4) Tj ET
+BT /F1 8.5 Tf 64 513 Td (Fil signal 28AWG \(TX?RX / RX?TX\)) Tj ET
+BT /F1 8.5 Tf 274 513 Td (2 fils) Tj ET
+BT /F1 8.5 Tf 319 513 Td (UART 921 600 bps ? latence < 1 ms) Tj ET
+0 0 0 rg 0 0 0 RG
+0.086 0.086 0.180 rg
+40 488 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 492 Td (4. Servomoteurs) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 470 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 473 Td (#) Tj ET
+BT /F2 8.5 Tf 64 473 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 473 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 473 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 457 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 460 Td (5) Tj ET
+BT /F1 8.5 Tf 64 460 Td (MG996R métal) Tj ET
+BT /F1 8.5 Tf 274 460 Td (18) Tj ET
+BT /F1 8.5 Tf 319 460 Td (15 kg·cm @ 6V ? même modèle sur toutes les articulations) Tj ET
+0 0 0 rg 0 0 0 RG
+0.086 0.086 0.180 rg
+40 435 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 439 Td (5. Caméras) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 417 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 420 Td (#) Tj ET
+BT /F2 8.5 Tf 64 420 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 420 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 420 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 404 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 407 Td (6) Tj ET
+BT /F1 8.5 Tf 64 407 Td (Module caméra OV2640 \(broche PWDN accessible\)) Tj ET
+BT /F1 8.5 Tf 274 407 Td (2) Tj ET
+BT /F1 8.5 Tf 319 407 Td (Alternance via broche PWDN ? connecté à ESP32 #2) Tj ET
+0 0 0 rg 0 0 0 RG
+0.086 0.086 0.180 rg
+40 382 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 386 Td (6. Écran & Audio) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 364 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 367 Td (#) Tj ET
+BT /F2 8.5 Tf 64 367 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 367 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 367 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 351 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 354 Td (7) Tj ET
+BT /F1 8.5 Tf 64 354 Td (Écran OLED SSD1306 1.3" 128x64 I2C) Tj ET
+BT /F1 8.5 Tf 274 354 Td (1) Tj ET
+BT /F1 8.5 Tf 319 354 Td (Connecté à ESP32 #2) Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 341 Td (8) Tj ET
+BT /F1 8.5 Tf 64 341 Td (Amplificateur I2S MAX98357A) Tj ET
+BT /F1 8.5 Tf 274 341 Td (1) Tj ET
+BT /F1 8.5 Tf 319 341 Td (Sortie audio 3W ? I2S bus 0 \(ESP32 #2\)) Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 325 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 328 Td (9) Tj ET
+BT /F1 8.5 Tf 64 328 Td (Haut-parleur 3W 4Ohm 36mm) Tj ET
+BT /F1 8.5 Tf 274 328 Td (1) Tj ET
+BT /F1 8.5 Tf 319 328 Td (Loge dans le châssis) Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 315 Td (10) Tj ET
+BT /F1 8.5 Tf 64 315 Td (Microphone INMP441) Tj ET
+BT /F1 8.5 Tf 274 315 Td (1) Tj ET
+BT /F1 8.5 Tf 319 315 Td (I2S numérique MEMS ? I2S bus 1 \(ESP32 #2\)) Tj ET
+0 0 0 rg 0 0 0 RG
+0.086 0.086 0.180 rg
+40 290 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 294 Td (7. Capteurs) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 272 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 275 Td (#) Tj ET
+BT /F2 8.5 Tf 64 275 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 275 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 275 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 259 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 262 Td (11) Tj ET
+BT /F1 8.5 Tf 64 262 Td (BNO085  \(IMU 9-DOF\)) Tj ET
+BT /F1 8.5 Tf 274 262 Td (1) Tj ET
+BT /F1 8.5 Tf 319 262 Td (Roll/Pitch/Yaw intégrés ? I2C ESP32 #1 ? recommandé) Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 249 Td (12) Tj ET
+BT /F1 8.5 Tf 64 249 Td (Capteurs tactiles bouts de pattes) Tj ET
+BT /F1 8.5 Tf 274 249 Td (6) Tj ET
+BT /F1 8.5 Tf 319 249 Td (GPIO ESP32 #1 ? un par patte) Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 233 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 236 Td (13) Tj ET
+BT /F1 8.5 Tf 64 236 Td (Module relais 5V) Tj ET
+BT /F1 8.5 Tf 274 236 Td (1) Tj ET
+BT /F1 8.5 Tf 319 236 Td (Coupure alimentation servos ? GPIO ESP32 #1) Tj ET
+0 0 0 rg 0 0 0 RG
+0.086 0.086 0.180 rg
+40 211 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 215 Td (8. Alimentation) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 193 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 196 Td (#) Tj ET
+BT /F2 8.5 Tf 64 196 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 196 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 196 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 180 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 183 Td (14) Tj ET
+BT /F1 8.5 Tf 64 183 Td (Batterie LiPo 3S 11.1V 5000mAh) Tj ET
+BT /F1 8.5 Tf 274 183 Td (1) Tj ET
+BT /F1 8.5 Tf 319 183 Td (Autonomie ~45-60 min) Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 170 Td (15) Tj ET
+BT /F1 8.5 Tf 64 170 Td (UBEC 6V / 15A-20A) Tj ET
+BT /F1 8.5 Tf 274 170 Td (1) Tj ET
+BT /F1 8.5 Tf 319 170 Td (Rail servos ? 18x MG996R pic ~12A) Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 154 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 157 Td (16) Tj ET
+BT /F1 8.5 Tf 64 157 Td (UBEC 5V / 3A) Tj ET
+BT /F1 8.5 Tf 274 157 Td (1) Tj ET
+BT /F1 8.5 Tf 319 157 Td (Rail électronique \(ESP32 #1 + #2, caméras, écran\)) Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 144 Td (17) Tj ET
+BT /F1 8.5 Tf 64 144 Td (Connecteur XT60 \(paires\)) Tj ET
+BT /F1 8.5 Tf 274 144 Td (2) Tj ET
+BT /F1 8.5 Tf 319 144 Td (Batterie + interrupteur principal) Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 128 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 131 Td (18) Tj ET
+BT /F1 8.5 Tf 64 131 Td (Interrupteur haute intensité 10A+) Tj ET
+BT /F1 8.5 Tf 274 131 Td (1) Tj ET
+BT /F1 8.5 Tf 319 131 Td (Mise sous tension principale) Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 118 Td (19) Tj ET
+BT /F1 8.5 Tf 64 118 Td (Condensateur 1000uF 16V) Tj ET
+BT /F1 8.5 Tf 274 118 Td (3) Tj ET
+BT /F1 8.5 Tf 319 118 Td (Anti-parasites rail servos) Tj ET
+0 0 0 rg 0 0 0 RG
+0.086 0.086 0.180 rg
+40 93 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 97 Td (9. Visserie & Fixations) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 75 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 78 Td (#) Tj ET
+BT /F2 8.5 Tf 64 78 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 78 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 78 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 62 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 65 Td (20) Tj ET
+BT /F1 8.5 Tf 64 65 Td (Vis M3x8) Tj ET
+BT /F1 8.5 Tf 274 65 Td (60) Tj ET
+BT /F1 8.5 Tf 319 65 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 52 Td (21) Tj ET
+BT /F1 8.5 Tf 64 52 Td (Vis M3x12) Tj ET
+BT /F1 8.5 Tf 274 52 Td (40) Tj ET
+BT /F1 8.5 Tf 319 52 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 3 0 R /Resources 1 0 R >>
+endobj
+5 0 obj
+<< /Length 5575 >>
+stream
+0.960 0.970 1.000 rg
+40 781 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 784 Td (22) Tj ET
+BT /F1 8.5 Tf 64 784 Td (Vis M3x16) Tj ET
+BT /F1 8.5 Tf 274 784 Td (20) Tj ET
+BT /F1 8.5 Tf 319 784 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 771 Td (23) Tj ET
+BT /F1 8.5 Tf 64 771 Td (Vis M2x8) Tj ET
+BT /F1 8.5 Tf 274 771 Td (30) Tj ET
+BT /F1 8.5 Tf 319 771 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 755 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 758 Td (24) Tj ET
+BT /F1 8.5 Tf 64 758 Td (Ecrous M3) Tj ET
+BT /F1 8.5 Tf 274 758 Td (60) Tj ET
+BT /F1 8.5 Tf 319 758 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 745 Td (25) Tj ET
+BT /F1 8.5 Tf 64 745 Td (Inserts thermofusibles M3) Tj ET
+BT /F1 8.5 Tf 274 745 Td (30) Tj ET
+BT /F1 8.5 Tf 319 745 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 729 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 732 Td (26) Tj ET
+BT /F1 8.5 Tf 64 732 Td (Crosses servo métal 25T) Tj ET
+BT /F1 8.5 Tf 274 732 Td (18) Tj ET
+BT /F1 8.5 Tf 319 732 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0.086 0.086 0.180 rg
+40 707 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 711 Td (10. Câblage) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 689 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 692 Td (#) Tj ET
+BT /F2 8.5 Tf 64 692 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 692 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 692 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 676 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 679 Td (27) Tj ET
+BT /F1 8.5 Tf 64 679 Td (Connecteurs JST-PH 3 broches mâles) Tj ET
+BT /F1 8.5 Tf 274 679 Td (20) Tj ET
+BT /F1 8.5 Tf 319 679 Td (Connecteurs servos) Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 666 Td (28) Tj ET
+BT /F1 8.5 Tf 64 666 Td (Fil silicone 22AWG rouge/noir) Tj ET
+BT /F1 8.5 Tf 274 666 Td (3m chacun) Tj ET
+BT /F1 8.5 Tf 319 666 Td (Alimentation servos) Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 650 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 653 Td (29) Tj ET
+BT /F1 8.5 Tf 64 653 Td (Fil de signal 28AWG) Tj ET
+BT /F1 8.5 Tf 274 653 Td (3m) Tj ET
+BT /F1 8.5 Tf 319 653 Td (I2C, I2S, GPIO, liaison UART inter-ESP32) Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 640 Td (30) Tj ET
+BT /F1 8.5 Tf 64 640 Td (Gaines thermoretractables \(assortiment\)) Tj ET
+BT /F1 8.5 Tf 274 640 Td (1 sachet) Tj ET
+BT /F1 8.5 Tf 319 640 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 624 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 627 Td (31) Tj ET
+BT /F1 8.5 Tf 64 627 Td (Serre-câbles) Tj ET
+BT /F1 8.5 Tf 274 627 Td (1 sachet) Tj ET
+BT /F1 8.5 Tf 319 627 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0.086 0.086 0.180 rg
+40 602 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 606 Td (11. Impression 3D) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 584 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 587 Td (#) Tj ET
+BT /F2 8.5 Tf 64 587 Td (Composant) Tj ET
+BT /F2 8.5 Tf 274 587 Td (Qté) Tj ET
+BT /F2 8.5 Tf 319 587 Td (Notes) Tj ET
+0.960 0.970 1.000 rg
+40 571 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 574 Td (32) Tj ET
+BT /F1 8.5 Tf 64 574 Td (Filament PETG 1kg) Tj ET
+BT /F1 8.5 Tf 274 574 Td (1) Tj ET
+BT /F1 8.5 Tf 319 574 Td (Résistant chaleur, moins cassant que PLA) Tj ET
+0 0 0 rg 0 0 0 RG
+0.086 0.086 0.180 rg
+40 549 515 18 re f
+1.000 1.000 1.000 rg
+BT /F2 10 Tf 44 553 Td (12. Coût Estimé) Tj ET
+0 0 0 rg 0 0 0 RG
+0.850 0.850 0.900 rg
+40 531 515 14 re f
+0 0 0 rg 0 0 0 RG
+BT /F2 8.5 Tf 42 534 Td (Catégorie) Tj ET
+BT /F2 8.5 Tf 64 534 Td (Prix approximatif) Tj ET
+BT /F2 8.5 Tf 274 534 Td () Tj ET
+BT /F2 8.5 Tf 319 534 Td () Tj ET
+0.960 0.970 1.000 rg
+40 518 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 521 Td (2x ESP32-S3-DevKit-C + 2x PCA9685) Tj ET
+BT /F1 8.5 Tf 64 521 Td (30-40 EUR) Tj ET
+BT /F1 8.5 Tf 274 521 Td () Tj ET
+BT /F1 8.5 Tf 319 521 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 508 Td (18x MG996R métal) Tj ET
+BT /F1 8.5 Tf 64 508 Td (55-75 EUR) Tj ET
+BT /F1 8.5 Tf 274 508 Td () Tj ET
+BT /F1 8.5 Tf 319 508 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 492 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 495 Td (BNO085 IMU) Tj ET
+BT /F1 8.5 Tf 64 495 Td (6-10 EUR) Tj ET
+BT /F1 8.5 Tf 274 495 Td () Tj ET
+BT /F1 8.5 Tf 319 495 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 482 Td (Caméras OV2640 x2) Tj ET
+BT /F1 8.5 Tf 64 482 Td (10-16 EUR) Tj ET
+BT /F1 8.5 Tf 274 482 Td () Tj ET
+BT /F1 8.5 Tf 319 482 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 466 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 469 Td (Écran, audio, INMP441) Tj ET
+BT /F1 8.5 Tf 64 469 Td (20-30 EUR) Tj ET
+BT /F1 8.5 Tf 274 469 Td () Tj ET
+BT /F1 8.5 Tf 319 469 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 456 Td (Alimentation \(UBEC 20A + 3A, LiPo\)) Tj ET
+BT /F1 8.5 Tf 64 456 Td (45-65 EUR) Tj ET
+BT /F1 8.5 Tf 274 456 Td () Tj ET
+BT /F1 8.5 Tf 319 456 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0.960 0.970 1.000 rg
+40 440 515 13 re f
+0 0 0 rg 0 0 0 RG
+BT /F1 8.5 Tf 42 443 Td (Visserie, câblage, filament) Tj ET
+BT /F1 8.5 Tf 64 443 Td (30-50 EUR) Tj ET
+BT /F1 8.5 Tf 274 443 Td () Tj ET
+BT /F1 8.5 Tf 319 443 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0.102 0.102 0.180 rg
+40 427 515 13 re f
+1.000 1.000 1.000 rg
+BT /F2 8.5 Tf 42 430 Td (TOTAL ESTIMÉ) Tj ET
+BT /F2 8.5 Tf 64 430 Td (~196-286 EUR) Tj ET
+BT /F2 8.5 Tf 274 430 Td () Tj ET
+BT /F2 8.5 Tf 319 430 Td () Tj ET
+0 0 0 rg 0 0 0 RG
+0.500 0.500 0.500 rg
+0.5 w 40 48 515 0 re S
+BT /F1 7 Tf 40 40 Td (Projet Hexapode ? github.com/LordBahri/hexapod) Tj ET
+BT /F1 7 Tf 475 40 Td (Liste générée automatiquement) Tj ET
+0 0 0 rg 0 0 0 RG
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 5 0 R /Resources 1 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000015505 00000 n 
+0000000219 00000 n 
+0000009670 00000 n 
+0000009774 00000 n 
+0000015401 00000 n 
+0000015568 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+15617
+%%EOF
